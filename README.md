@@ -1,54 +1,105 @@
-# 🚀 Problem Solver & Mathematician
+# Hi, I'm Demel C John 👋
+
+### Software Engineer | Problem Solver | Mathematics Enthusiast
+
+I build software, solve complex problems, and explore the intersection of mathematics, logic, and computer science.
+
+Currently working as a **Full-Stack Software Engineer at Air India**, developing enterprise applications, modernizing large-scale systems, and exploring AI-driven engineering solutions.
+
+I enjoy understanding how systems work under the hood, designing efficient architectures, and turning complex problems into simple, maintainable solutions.
+
+---
+
+## About Me
+
+- 💼 Software Engineer at **Air India**
+- 🎓 B.Tech in Computer Science & Engineering with a Minor in Mathematics from **College of Engineering Trivandrum (CET)**
+- 🧩 Passionate about algorithms, mathematical reasoning, and computational problem-solving
+- ⚙️ Interested in distributed systems, backend engineering, and system design
+- 🤖 Exploring AI agents, developer productivity, and intelligent automation
+- ☁️ Expanding my knowledge of cloud architecture and Microsoft Azure
+
+---
+
+## Engineering Highlights
+
+- Migrated **24 Angular projects** into an Nx monorepo, standardizing development workflows and shared libraries.
+- Modernized enterprise applications from **Angular 14 to 19**, resolving 100+ compatibility issues.
+- Built a Python-based AI agent to automate Figma-to-code reviews for **30+ UI pull requests daily**.
+- Developed booking, cancellation, and refund workflows for Air India's digital platform.
+- Contributed to cargo management applications supporting **80+ global service centers**.
+- Built a full-stack data management platform serving **20+ schools and 600+ teachers**.
+- Contributed to the architecture and development of enterprise safety and quality management systems.
+
+---
+
+## Tech Stack
+
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=java,python,typescript,javascript,cpp,c,cs,go)](https://skillicons.dev)
+
+### Backend Engineering
+
+[![Backend](https://skillicons.dev/icons?i=spring,nodejs,express,fastapi)](https://skillicons.dev)
+
+Spring Boot · Spring Security · REST APIs · Microservices · JPA · Hibernate · Liquibase
+
+### Frontend Engineering
+
+[![Frontend](https://skillicons.dev/icons?i=angular,react,nextjs,html,css,figma)](https://skillicons.dev)
+
+Angular · React · Next.js · Ionic · Materialize CSS · Nx · Adobe Experience Manager
+
+### Databases
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb)](https://skillicons.dev)
+
+### Cloud, DevOps & Tools
+
+[![Tools](https://skillicons.dev/icons?i=azure,docker,kubernetes,linux,git,github,bitbucket,cypress,unity)](https://skillicons.dev)
+
+CI/CD · Maven · Gradle · Monorepos · Automated Testing
+
+### Data Science & AI
+
+[![AI](https://skillicons.dev/icons?i=python,opencv)](https://skillicons.dev)
+
+Pandas · Seaborn · OpenCV · AI Agents · Model Context Protocol (MCP)
+
+---
+
+## Areas of Interest
+
+- Data Structures & Algorithms
+- Applied Mathematics & Computational Thinking
+- Distributed Systems & Scalable Architecture
+- Database Design & Performance Optimization
+- Artificial Intelligence & Intelligent Automation
+- Cloud Computing & Infrastructure
+- Software Architecture & Developer Experience
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Welcome%20to%20my%20Logic%20Lab&fontSize=50&animation=fadeIn" width="100%" />
-</p>
-
-### 🧠 Profile Summary
-I bridge the gap between complex mathematical theory and high-performance software. I treat code as applied logic, specializing in building scalable applications with a focus on **Angular** and **Node.js**.
-
----
-
-## 🌟 Primary Focus
-<p align="left">
-  <a href="https://angular.io/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular" width="65" height="65"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="65" height="65"/>
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=demelcjohn&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=demelcjohn&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🛠️ Full Technical Arsenal
-*All tools and languages organized for easy navigation.*
+## Connect
 
-| Category | Tools & Languages |
-| :--- | :--- |
-| **Frontend** | <p align="left"><a href="https://www.w3.org/html/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40"/> </a> <a href="https://www.w3schools.com/css/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40"/> </a> <a href="https://reactjs.org/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40"/> </a> <a href="https://nextjs.org/"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40"/> </a> <a href="https://materializecss.com/"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40"/> </a> <a href="https://www.figma.com/"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40"/> </a></p> |
-| **Logic & Core** | <p align="left"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40"/> </a> <a href="https://www.typescriptlang.org/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40"/> </a> <a href="https://www.python.org"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40"/> </a> <a href="https://www.cprogramming.com/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40"/> </a> <a href="https://www.w3schools.com/cpp/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40"/> </a> <a href="https://www.w3schools.com/cs/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40"/> </a> <a href="https://golang.org"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40"/> </a> <a href="https://www.java.com"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40"/> </a></p> |
-| **Data & Math** | <p align="left"><a href="https://pandas.pydata.org/"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40"/> </a> <a href="https://seaborn.pydata.org/"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40"/> </a> <a href="https://opencv.org/"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40"/> </a></p> |
-| **Infrastructure** | <p align="left"><a href="https://www.postgresql.org"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40"/> </a> <a href="https://www.mysql.com/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40"/> </a> <a href="https://www.linux.org/"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40"/> </a> <a href="https://git-scm.com/"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40"/> </a> <a href="https://www.cypress.io"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40"/> </a> <a href="https://unity.com/"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40"/> </a></p> |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/demelcjohn)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:demal.john007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/demelcjohn)
 
 ---
 
-## 📈 Activity & Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=demelcjohn&show_icons=true&theme=radical&count_private=true" alt="Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=demelcjohn&theme=radical" alt="Streak" />
-</p>
-
----
-
-### 📫 Connect with me:
-<p align="left">
-<a href="mailto:demal.john007@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/demelcjohn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
----
-<p align="center">
-  <i>"Pure mathematics is, in its way, the poetry of logical ideas." - Albert Einstein</i>
+  <i>"Pure mathematics is, in its way, the poetry of logical ideas."</i>
+  <br/>
+  — Albert Einstein
 </p>
